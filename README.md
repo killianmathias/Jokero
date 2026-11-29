@@ -1,6 +1,6 @@
 # 🃏 Jokero
 
-**Jokero** is a roguelike card game inspired by [Balatro](https://www.playbalatro.com/), built with **Flutter** (Dart). The player builds poker hands, leverages **Jokers** with unique effects, and upgrades hand types with **Planet cards** to reach ever-higher scores and clear 8 successive antes.
+**[Jokero](https://jokero.killianmathias.fr)** is a roguelike card game inspired by [Balatro](https://www.playbalatro.com/), built with **Flutter** (Dart). The player builds poker hands, leverages **Jokers** with unique effects, and upgrades hand types with **Planet cards** to reach ever-higher scores and clear 8 successive antes.
 
 <p align="center">
   <img src="assets/icon/app_icon.png" width="120" alt="Jokero Icon" />
