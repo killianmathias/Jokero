@@ -283,7 +283,7 @@ Planet cards **permanently upgrade** the base values (Chips and Mult) of a poker
   <img src="assets/planets/saturne.png" width="50" alt="Saturn" />
   <img src="assets/planets/uranus.png" width="50" alt="Uranus" />
   <img src="assets/planets/neptune.png" width="50" alt="Neptune" />
-  <img src="assets/planets/pluto.png" width="50" alt="Pluto" />
+  <img src="assets/planets/pluton.png" width="50" alt="Pluto" />
   <img src="assets/planets/sun.png" width="50" alt="The Sun" />
 </p>
 
